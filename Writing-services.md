@@ -48,3 +48,7 @@ exports.createSimpleTile = function() {
   );
 }
 ```
+
+It's important to write the methods that access `this.$` as `function ()` instead of lambdas in the form of `() =>` due to the scoping rules in Javascript.
+
+In the above example, buttons and an URL-redirect action is created and then referred inside the generic tile construction. This pattern is helpful in composing complex rich response objects to reply with.
