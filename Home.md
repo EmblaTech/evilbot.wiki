@@ -85,7 +85,7 @@ The SendService is a service abstraction written by the developer. See *Service*
 
 Services should contain the domain logic of the bot. They can be used to abstract API calls as well as rich response construction.
 
-Evilbot APIs such as `.send`, `.factories` and references to all other services written by the user are exposed in a service's `this.$`.
+Evilbot APIs such as `.send` and `.factories` are exposed in a service's `this.$`.
 
 ```javascript
 const SendService = {
