@@ -3,7 +3,7 @@
 Take this example of a send-abstraction service:
 
 ```javascript
-/* 📁/send-service.js */
+// 📁/send-service.js
 
 exports.sendText = function(userId, msg) { 
   return this.$.send.text(userId, msg)
