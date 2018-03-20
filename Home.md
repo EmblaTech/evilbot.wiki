@@ -12,7 +12,8 @@ The dependencies for the current version are as follows:
   "dependencies": {
     "express": "4.16.2",
     "body-parser": "1.18.2",
-    "request": "2.83.0"
+    "request": "2.83.0",
+    "rxjs": "5.5.6"
   },
   ...
 }
