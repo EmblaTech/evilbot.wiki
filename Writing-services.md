@@ -30,24 +30,16 @@ An Evilbot service is similar in use to an ASP.NET or Angular service. In the mo
 ```javascript
 //📁/tiles-factory.js
 
-exports.createSimpleTile = function() { 
+exports.createSimpleTile = function () { 
   return this.$.factories.tile.generic(
     'My tile', 
     'Lorem ipsum dolor sit amet', 
-    'https://___.png', 
-    this.createSimpleAction(),
+    'https://__.png', 
+    this.$.factories.action.url('https://medium.com/emblatech'),
     [ 
-      this.createSimpleButton('Tap me!', 'demo.simpleTile.buttons.1'), // text, postback/id
-      this.createSimpleButton('Tap me!', 'demo.simpleTile.buttons.2'),
+      this.$.factories.button.postback('Tap me!', 'demo.simpleTile.buttons.1'), 
+      this.$.factories.button.postback('Tap me!', 'demo.simpleTile.buttons.2'),
     ]
   )
-};
-
-const createSimpleButton = function(title, id) {
-  return this.$.factories.button.postback(title, id)
-};
-
-const createSimpleAction = function() {
-  return this.$.factories.action.url('https://medium.com/emblatech')
 };
 ```
