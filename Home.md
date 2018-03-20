@@ -18,7 +18,7 @@ The dependencies for the current version are as follows:
 }
 ```
 
-## Startup server
+## Basic bot
 
 ```javascript
 const app = require('./evil/core')
