@@ -20,7 +20,7 @@ An Evilbot service is similar in use to an ASP.NET or Angular service. In the mo
 
 ## `this.$` children available for services
 
-|API      |Description                                            |
-|---------|-------------------------------------------------------|
-|factories|Construction methods for rich response creation        |
-|send     |Send methods for different supported types of responses|
+|API|Description|
+|---|-----------|
+|factories|Construction methods for rich response creation|
+|send|Send methods for different supported types of responses|
